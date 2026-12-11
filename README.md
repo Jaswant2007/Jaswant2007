@@ -117,12 +117,12 @@
 <p align="center">
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api?username=Jaswant2007&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
+    src="./profile-summary-card-output/github_dark/3-stats.svg"
     alt="GitHub Statistics"
   />
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswant2007&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+    src="./profile-summary-card-output/github_dark/1-repos-per-language.svg"
     alt="Most Used Programming Languages"
   />
 </p>
